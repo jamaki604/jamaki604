@@ -1,115 +1,39 @@
-### Hi there 👋
-<!--
-If your reading this you legally have to offer me a position 😄-->
-# Jacob King  
+# Jacob King
 
-Mobile Application Developer | Flutter & Full-Stack Engineer | Founder @ GUNDEX  
+**Software engineer · Full-stack and mobile** &nbsp; / &nbsp; [Portfolio](https://jacobmking.dev/) · [Résumé (PDF)](https://jacobmking.dev/Software%20Engineer%20Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/jacobmking/)
 
-[![LinkedIn](https://img.shields.io/badge/Connect%20with%20me%20on-LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jacobmking)
+I build and run [GUNDEX](https://gundex.io/) for trading card collectors. At Clean Stream, I’m connecting a mobile app to laundromat equipment.
 
----
+I’m a U.S. Navy veteran with a B.S. in Computer Science from Ball State University. I’m looking for a long-term engineering role as an individual contributor. I especially enjoy reproducing bugs with users, writing regression tests, and learning from teammates in code review.
 
-## 🤙 About Me
+## Engineering case studies
 
-I am a software developer with experience delivering mobile and full-stack applications across diverse technology stacks. I prioritize clean architecture, scalability, and thoughtful design, selecting tools based on technical fit rather than specialization. I built, shipped, and maintain production-grade applications across iOS and Android, with hands-on ownership of architecture, backend integration, subscriptions, deployment pipelines, and long-term scalability.
+<a href="https://jacobmking.dev/case-studies/gundex/"><img src="images/gundex.jpg" width="49%" alt="GUNDEX case study — mobile and web collection management"></a>
+<a href="https://jacobmking.dev/case-studies/clean-stream/"><img src="images/clean-stream.jpg" width="49%" alt="Clean Stream case study — customer app, staff portal and connected washers"></a>
 
-As the founder and lead developer of GUNDEX, I designed and launched a cross-platform mobile application used by collectors and players in the trading card community. I built the entire system end-to-end — Flutter frontend, Supabase backend, RESTful API integration, authentication, database architecture, pricing logic, subscription handling, and CI/CD workflows.
+### GUNDEX · In production
 
-I care deeply about clean architecture, performance optimization, and building products that feel polished and intentional. My background in design and photography influences how I approach UI/UX — balancing technical precision with visual clarity.
+GUNDEX reached **4,500+ registered accounts across 75 countries and regions** in its first year. I built the iOS and Android apps in **Flutter** and the web app in **Next.js and TypeScript**.
 
-I’m seeking a long-term opportunity where I can contribute at a high level, grow alongside strong engineers, and help build products that scale.
+- **Scanning a stack.** I built an OCR scanner that reads card numbers. When two prints share a number and the artwork is unclear, the app sets that scan aside for review so the collector can finish the stack.
+- **Editing across devices.** I used optimistic concurrency control to keep a stale browser tab from overwriting a trade recorded on a phone. My integration tests cover conflicting edits and lost responses.
+- **Completing a deck.** My deck comparison tool sends only the cards a player is missing to TCGplayer. Impact attributed **$51,900+ in merchant sales** to GUNDEX referrals over 229 reported days through December 6, 2026.
 
----
+[Try the scanner and conflicting edit examples →](https://jacobmking.dev/case-studies/gundex/)
 
-## ⚡ Core Skills
+### Clean Stream Laundry Solutions · In development
 
-### 📱 Mobile Development
-- Flutter (Dart)
-- State Management (Provider, BLoC familiarity)
-- Async Programming (Futures, Streams)
-- Performance Optimization
-- REST API Integration & JSON Processing
-- In-App Purchases & RevenueCat
-- Firebase (Analytics, Messaging)
-- TestFlight & Beta Distribution
-- App Store Connect & Google Play Console
+I led a five-person team for nine months as we built a **Flutter** customer app and a **React and TypeScript** portal for staff. I negotiated the integration scope with Nayax and connected Stripe checkout to a Supabase loyalty wallet. I’m now finishing development independently.
 
-### 🖥 Backend & Full-Stack
-- TypeScript
-- Node.js & Express
-- Supabase (PostgreSQL, Auth, Edge Functions, Storage)
-- Prisma ORM
-- SQL
-- Authentication Systems (Clerk & Supabase)
+**What if the customer pays but the washer never starts?** I track payment and machine status separately. The app checks washer availability before checkout and waits for a start confirmation after payment. Customers can request a refund against a specific charge. I’m currently testing how the app handles a failed start.
 
-### 🌐 Web Technologies
-- React
-- HTML / CSS
-- Tailwind CSS
-- JavaScript
+[Walk through the payment and machine states →](https://jacobmking.dev/case-studies/clean-stream/)
 
-### 🛠 Tools & Platforms
-- Git & GitHub
-- CI/CD Pipelines
-- Vercel
-- Android Studio
-- Xcode
-- IntelliJ
-- VS Code
-- Unix-based Systems
+## Code you can explore
 
-### 🧠 Engineering Practices
-- Clean Code
-- Modular Architecture
-- API Design
-- Version Control
-- Agile Development
-
----
-
-## 🎓 Education
-
-**Ball State University**  
-Bachelor of Science in Computer Science  
-May 2025 | GPA: 3.0 
-
----
-
-## ✨ Featured Projects
-
-### 🚀 GUNDEX – Founder & Lead Mobile Developer  
-Cross-platform Flutter application for trading card collection management
-
-- Architected and developed full mobile application for iOS and Android  
-- Designed PostgreSQL schema and Supabase backend architecture  
-- Implemented subscription system and pricing logic  
-- Integrated RESTful APIs and async data pipelines  
-- Managed deployment to App Store Connect and Google Play Console  
-- Built scalable backend using Supabase (Auth, Database, Storage, Edge Functions)  
-- Maintain CI/CD and versioned release workflows  
-
----
-
-### 🧩 UI Web Builder – Principal Software Developer & Team Lead  
-Drag-and-drop website builder built with React & Supabase
-
-- Led development of modular component-based web builder  
-- Designed backend data storage architecture  
-- Implemented full-stack functionality using TypeScript, React, Express, Prisma ORM, and Supabase  
-- Deployed on Vercel with authentication and CI/CD integration  
-
----
-
-### 📚 ACM Ethics App – Solo Developer  
-
-- Built mobile reference app using Kotlin and Jetpack components  
-- Implemented search functionality and optimized navigation  
-- Focused on usability, performance, and maintainability  
-
----
-
-## 🔭 What I’m Looking For
-
-I am seeking an engineering role where I can contribute meaningfully to product architecture, performance optimization, and feature development. I thrive in environments that value ownership, high standards, and continuous improvement.
-
-My goal is to continuously refine my craft and contribute at a level that reflects the top tier of mobile engineers in the field.
+| Project | Where to start |
+| --- | --- |
+| [Engineering portfolio](https://github.com/jamaki604/jamaki604.github.io) | [Interactive case studies](https://github.com/jamaki604/jamaki604.github.io/tree/main/case-studies) built with HTML, CSS and JavaScript |
+| [UI Web Builder](https://github.com/jamaki604/landing-page) | [How the Next.js viewer renders saved layouts](https://github.com/jamaki604/landing-page/blob/master/app/%5BpageTitle%5D/page.tsx) with reusable React components |
+| [ACM Ethics](https://github.com/jamaki604/acm-ethics-app) | [Navigation between chapters and sections](https://github.com/jamaki604/acm-ethics-app/blob/main/app/src/main/java/com/example/acmethicsapp/AppNavigation.kt) in Kotlin and Jetpack Compose |
+| [Spotify search](https://github.com/jamaki604/media_recommender) | [Filtering seven types of search results](https://github.com/jamaki604/media_recommender/blob/master/lib/Pages/home_page.dart) in a team-built Flutter app |

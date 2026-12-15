@@ -6,7 +6,7 @@ I build and run [GUNDEX](https://gundex.io/) for trading card collectors. At Cle
 
 I’m a U.S. Navy veteran with a B.S. in Computer Science from Ball State University. I’m looking for a long-term engineering role as an individual contributor. I especially enjoy reproducing bugs with users, writing regression tests, and learning from teammates in code review.
 
-## Engineering case studies
+## Selected engineering projects
 
 <a href="https://jacobmking.dev/case-studies/gundex/"><img src="images/gundex.jpg" width="49%" alt="GUNDEX case study — mobile and web collection management"></a>
 <a href="https://jacobmking.dev/case-studies/clean-stream/"><img src="images/clean-stream.jpg" width="49%" alt="Clean Stream case study — customer app, staff portal and connected washers"></a>
@@ -28,6 +28,14 @@ I led a five-person team for nine months as we built a **Flutter** customer app 
 **What if the customer pays but the washer never starts?** I track payment and machine status separately. The app checks washer availability before checkout and waits for a start confirmation after payment. Customers can request a refund against a specific charge. I’m currently testing how the app handles a failed start.
 
 [Walk through the payment and machine states →](https://jacobmking.dev/case-studies/clean-stream/)
+
+### [Jacob King Photography & Cinema](https://jacobmking.com/) · In production
+
+I built a gallery for 169 of my photographs. To preserve the framing and sequence on smaller screens, I used **dynamic programming in JavaScript** to choose row breaks for each series. The algorithm weighs how each break affects the remaining rows.
+
+Visitors can start a booking inquiry from any photo. A **Cloudflare Worker** checks the photo ID against the catalog and includes a link to that exact shot in the email.
+
+[Compare wide and phone layouts →](https://jacobmking.dev/#photography) · [Browse the live gallery →](https://jacobmking.com/places/)
 
 ## Code you can explore
 
